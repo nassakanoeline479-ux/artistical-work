@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fine Art Gallery - Ms. NAMUKONSE JACKLINE</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff8f0;color:#333}
+header{background:#4a1a1a;color:white;padding:20px;text-align:center}
+nav{background:#8b4513;padding:12px;text-align:center;position:sticky;top:0}
+nav a{color:white;text-decoration:none;margin:0 8px;font-weight:bold;font-size:13px}
+nav a:hover{color:#ffd700}
+.slideshow{width:1000px;height:350px;max-width:95%;margin:20px auto;position:relative;overflow:hidden;border:5px solid #4a1a1a;border-radius:10px;background:#000}
+.slide{display:none;width:100%;height:100%}
+.slide img{width:100%;height:100%;object-fit:cover}
+.slide-text{position:absolute;bottom:0;left:0;right:0;background:rgba(0,0,0,0.6);color:white;padding:10px;text-align:center}
+.prev,.next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.6);color:white;border:none;padding:12px;cursor:pointer;font-size:20px}
+.prev{left:10px}.next{right:10px}
+.container{width:1000px;max-width:95%;margin:auto;padding:10px}
+.welcome{text-align:center;padding:20px;background:#ffeecb;border-radius:10px;margin:20px 0}
+.buy-btn{background:#25D366;color:white;padding:12px 25px;text-decoration:none;border-radius:25px;font-weight:bold;display:inline-block;margin-top:10px}
+h2.title{color:#4a1a1a;border-bottom:3px solid #8b4513;padding-bottom:5px;margin:30px 0 15px}
+.grid{display:flex;flex-wrap:wrap;gap:15px;justify-content:center}
+.card{width:300px;border:1px solid #ddd;border-radius:10px;overflow:hidden;background:white}
+.card img{width:100%;height:200px;object-fit:cover}
+.card-body{padding:15px;text-align:center}
+.price{color:green;font-weight:bold;font-size:18px;margin:8px 0}
+.order-btn{background:#8b4513;color:white;padding:8px 15px;text-decoration:none;border-radius:5px;display:inline-block}
+.teacher-box{display:flex;flex-wrap:wrap;gap:20px;background:#fff;border:2px solid #8b4513;padding:20px;border-radius:10px}
+.teacher-box img{width:250px;height:300px;object-fit:cover;border-radius:10px}
+.teacher-info{flex:1;min-width:280px}
+.teacher-info p{margin:8px 0;line-height:1.6}
+footer{background:#4a1a1a;color:white;text-align:center;padding:20px;margin-top:30px}
+footer a{color:#ffd700}
+</style>
+</head>
+<body>
+
+<header>
+<h1> DIT/26D/U/A0480🎨 FINE ART GALLERY</h1>
+<p>Original Art by Ms. NAMUKONSE JACKLINE - Buy Online | Kampala, Uganda</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#gallery">Photo Gallery</a>
+<a href="#nature">Nature</a>
+<a href="#human">Human Person Drawings</a>
+<a href="#handcrafts">Hand Crafts</a>
+<a href="#still">Still Art Samples</a>
+<a href="#tie-dye">Tie and Dye</a>
+<a href="#history">History of Art</a>
+<a href="#imaginative">Imaginative Composition</a>
+<a href="#bibliography">Bibliography</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="home">
+
+<!-- SLIDESHOW 1000 x 350 -->
+<div class="slideshow">
+<div class="slide" style="display:block"><img src="image/Nature Art.jpg"><div class="slide-text"><b>Nature Art</b> - UGX 150,000</div></div>
+<div class="slide"><img src="image/human.jpg"><div class="slide-text"><b>Human Person Drawing</b> - UGX 120,000</div></div>
+<div class="slide"><img src="image/handcraft.jpg"><div class="slide-text"><b>Hand Crafts</b> - UGX 50,000</div></div>
+<div class="slide"><img src="image/still art samples.jpg"><div class="slide-text"><b>still art samples</b> - UGX 100,000</div></div>
+<div class="slide"><img src="image/Tie and Dye - Copy.jpg"><div class="slide-text"><b>Tie and Dye</b> - UGX 80,000</div></div>
+<div class="slide"><img src="image/imaginative.jpg"><div class="slide-text"><b>Imaginative Composition</b> - UGX 180,000</div></div>
+<button class="prev" onclick="changeSlide(-1)">❮</button>
+<button class="next" onclick="changeSlide(1)">❯</button>
+</div>
+
+<div class="welcome">
+<h2>Welcome to My Art World</h2>
+<p>All art pieces are original, handmade by your Fine Art Teacher. View, choose and order online. We deliver in Kampala and across Uganda.</p>
+<a class="buy-btn" href="https://wa.me/256707506100?text=Hello%20Teacher,%20I%20want%20to%20buy%20art">📱 ORDER ON WHATSAPP NOW</a>
+</div>
+
+<h2 class="title" id="gallery">📸 Photo Gallery - All Art Pieces</h2>
+<p>All photos captured using digital camera and image scanner where necessary.</p>
+
+<h2 class="title" id="nature">🌿 Nature</h2>
+<div class="grid">
+<div class="card"><img src="image/Nature.jpg"><div class="card-body"><h3>Nature - Cows in Field</h3><p>Acrylic on Canvas</p><div class="price">UGX 150,000</div><a class="order-btn" href="https://wa.me/256707506100?text=I%20want%20Nature%20Art">Buy Now</a></div></div>
+<div class="card"><img src="image/Nature.jpg"><div class="card-body"><h3>Nature - Landscape</h3><p>Water Colour</p><div class="price">UGX 130,000</div><a class="order-btn" href="https://wa.me/256707506100?text=I%20want%20Nature%20Landscape">Buy Now</a></div></div>
+</div>
+
+<h2 class="title" id="human">👤 Human Person Drawings</h2>
+<div class="grid">
+<div class="card"><img src="image/human.jpg"><div class="card-body"><h3>Portrait - Elder</h3><p>Pencil Drawing</p><div class="price">UGX 120,000</div><a class="order-btn" href="https://wa.me/256707506100?text=I%20want%20Portrait">Buy Now</a></div></div>
+</div>
+
+<h2 class="title" id="handcrafts">🧺 Hand Crafts</h2>
+<div class="grid">
+<div class="card"><img src="image/handcraft.jpg"><div class="card-body"><h3>Handmade Basket</h3><p>Natural Fibres</p><div class="price">UGX 50,000</div><a class="order-btn" href="https://wa.me/256707506100?text=I%20want%20Basket">Buy Now</a></div></div>
+</div>
+
+<h2 class="title" id="still">🍎 Still Art Samples</h2>
+<div class="grid">
+<div class="card"><img src="image/still.jpg"><div class="card-body"><h3>Still Life - Fruits</h3><p>Oil on Canvas</p><div class="price">UGX 100,000</div><a class="order-btn" href="https://wa.me/256707506100?text=I%20want%20Still%20Life">Buy Now</a></div></div>
+</div>
+
+<h2 class="title" id="tie-dye">🌈 Tie and Dye</h2>
+<div class="grid">
+<div class="card"><img src="image/Tie and Dye Shirt.jpg"><div class="card-body"><h3>Tie and Dye - Shirt</h3><p>Cotton Fabric</p><div class="price">UGX 60,000</div><a class="order-btn" href="https://wa.me/2567506100?text=I%20want%20Tie%20Dye%20Shirt">Buy Now</a></div></div>
+</div>
+
+<h2 class="title" id="history">📜 History of Art</h2>
+<p>Art has a long history in Uganda and Africa - from rock paintings, bark cloth, to modern canvas art. This teacher teaches both traditional African art and modern art techniques. Her work combines Ugandan culture with modern style.</p>
+<p style="margin-top:10px"><b>Learn more:</b> <a href="https://en.wikipedia.org/wiki/History_of_art" target="_blank">Click here for History of Art</a></p>
+
+<h2 class="title" id="imaginative">💭 Imaginative Composition</h2>
+<div class="grid">
+<div class="card"><img src="image/imaginative.jpg"><div class="card-body"><h3>Dream World</h3><p>Imaginative Composition</p><div class="price">UGX 180,000</div><a class="order-btn" href="https://wa.me/256707506100?text=I%20want%20Dream%20World">Buy Now</a></div></div>
+</div>
+
+<h2 class="title" id="bibliography">👩‍🏫 Bibliography - About The Teacher</
+<img src="image/teacher.jpg" alt="Teacher Photo">
+<div class="The main purpose for this project is to help a fine art Teacherto advetise , display and sell her artwork throught the internet">
+<h3>Ms. NAMUKONSE JACKLINE</h3>
+<p><b>Profile:</b> Fine Art Teacher with over 10 years experience teaching Nature, Human Person Drawing, Hand Crafts, Still Art, Tie and Dye and Imaginative Composition.</p>
+<p><b>Academic Qualifications:</b></p>
+<ul style="margin-left:20px">
+<li>Bachelor's Degree in Fine Art - Makerere University</li>
+<li>Diploma in Art and Design</li>
+<li>Certificate in Art Education</li>
+</ul>
+<p><b>Special Skills:</b> Painting, Drawing, Tie and Dye, Hand Crafts, Sculpture, Digital Art</p>
+<p id="contact"><b>Contacts:</b><br>
+📞 Phone: +256 707 506 100<br>
+📧 Email: namukonsejackline@gmail.com<br>
+📍 Location: Kampala, Uganda<br>
+💬 WhatsApp: <a href="https://wa.me/256707506100">Chat on WhatsApp</a></p>
+<a class="buy-btn" href="mailto:namukonsejackline@gmail.com?subject=I%20want%20to%20buy%20Art">📧 Email Teacher to Order</a>
+</div>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Fine Art Gallery - Ms. NAMUKOSE JACKLINE/p>
+<p><a href="#bibliography">Bibliography</a> | <a href="#gallery">Photo Gallery</a> | <a href="#contact">Contact Us</a></p>
+<p>Visitors can get in touch via WhatsApp, Email or Phone above.</p>
+</footer>
+
+<script>
+let slideIndex=0;
+let slides=document.getElementsByClassName("slide");
+function showSlide(n){
+for(let i=0;i<slides.length;i++){slides[i].style.display="none";}
+slideIndex+=n;
+if(slideIndex>=slides.length){slideIndex=0;}
+if(slideIndex<0){slideIndex=slides.length-1;}
+slides[slideIndex].style.display="block";
+}
+function changeSlide(n){showSlide(n);}
+setInterval(function(){showSlide(1);},3000);
+</script>
+
+</body>
+</html>
